@@ -6,6 +6,8 @@
 
 An MCP server for the Mamba Labs Local Rank and Map Pack Tracker actor on Apify. Give it keywords, locations, and a domain or business name. Each run searches Google from each location and returns one row per keyword and location with the organic position, the map pack position, and the local finder position.
 
+![Local Rank and Map Pack Tracker output sample](docs/screenshots/local-rank-map-pack-tracker.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
