@@ -24,6 +24,7 @@ An MCP server for the Mamba Labs Local Rank and Map Pack Tracker actor on Apify.
 - Each place name is turned into coordinates and the Google search is placed at that point, so a check for Austin returns the Austin map pack.
 - Per row: `organic_position` (up to 50 deep), `local_pack_position` (1 to 3), `local_finder_position` (top 20), and the matched listing's rating, review count, category, phone, website, and address.
 - `top_organic_domains` and `top_local_businesses` name who holds the top spots.
+- `top_competitor_name`, `top_competitor_rating`, `top_competitor_review_count`, and `review_gap_to_top` (your reviews minus theirs) for the highest listed business that is not yours.
 - With `state_key`, each row carries the previous positions and the change, so a weekly schedule becomes a rank history.
 - An empty position means not found in the positions checked. Blocked rows come back free with a `row_status` saying so.
 
